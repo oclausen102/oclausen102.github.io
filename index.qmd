@@ -1,11 +1,20 @@
 ---
-title: "oclausen102.github.io"
+title: "Olivia Clausen"
+image: cropped 2.png
+about: 
+  template: jolla
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: linkedin.com/in/oliviaclausen102
+    - icon: github
+      text: GitHub
+      href: https://github.com/oclausen102
+    - icon: envelope
+      text: Email
+      href: mailto:olivia.clausen@colostate.edu
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+This is a personal website

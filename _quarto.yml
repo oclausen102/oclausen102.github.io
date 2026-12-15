@@ -1,21 +1,25 @@
+
 project:
   type: website
   output-dir: docs
+
 website:
-  title: "oclausen102.github.io"
+  title: "Olivia Clausen"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: about.qmd
+        text: About
 
 format:
   html:
     theme:
-      - cosmo
+      - sandstone
       - brand
     css: styles.css
     toc: true
 
 editor: visual
+
 
