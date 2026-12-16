@@ -8,7 +8,7 @@ about:
   links:
     - icon: linkedin
       text: LinkedIn
-      href: linkedin.com/in/oliviaclausen102
+      href: https://www.linkedin.com/in/oliviaclausen102/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BomLHu3IkTVWrLwk8pIR%2FCA%3D%3D
     - icon: github
       text: GitHub
       href: https://github.com/oclausen102
