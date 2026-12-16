@@ -14,7 +14,7 @@ website:
 
       - text: About
         menu:
-          - href: education.qmd
+          - href: Education.qmd
             text: Education
           - href: research.qmd
             text: Research Experience
