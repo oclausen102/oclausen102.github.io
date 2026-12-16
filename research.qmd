@@ -1,0 +1,54 @@
+---
+title: "Research Experience"
+---
+
+::: {.columns}
+::: {.column width="40%"}
+![](images/awi.png){width="100%"}
+:::
+::: {.column width="60%"}
+
+## Alfred Wegener Institute
+
+**Research Assistant \| Bremerhaven, Germany \| Winter/Spring 2025**
+
+- Assisted PhD researchers with marine climate change related research
+
+- Processed samples and performed tissue extraction of polar marine snail species, *Littorina littorea*
+
+- Operated lab equipment: Precellys Tissue Homogenizer, Cryomill, centrifuge, microtome Prepared tissue for histology using paraffin embedding and microtome slicing
+
+- Conducted assays including PCR, catalase activity, Bradford protein assay, H&E staining, metabolite concentration analysis
+
+- Maintained lab organization and documentation according to safety protocols
+:::
+::::
+
+------------------------------------------------------------------------
+
+::: {.columns}
+::: {.column width="60%"}
+
+## Louis Calder Center Biological Field Station
+
+**Research Fellow \| Armonk, NY \| Spring 2023–Winter 2024**
+
+- Studied invasive species feeding patterns in aquatic ecosystems (*Potamopyrgus antipodarum, Gammarus lacustris, Dreissena bugensis*)
+
+- Conducted microscopy for algal species identification
+
+- Designed flexible field sampling protocols and maintained long-term data records
+
+- Assisted PhD-level research and contributed to grant proposal drafting
+
+- Presented 10-week independent project at the Summer Undergraduate Research Symposium (2023)
+:::
+::: {.column width="40%"}
+![](images/calder.jpeg){width="100%"}
+:::
+::::
+## Research Poster
+
+Interested in learning more about my research?
+
+[View my research poster](poster.qmd)

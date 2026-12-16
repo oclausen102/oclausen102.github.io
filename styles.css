@@ -1,1 +1,170 @@
 /* css styles */
+/* Overall website */
+body {
+  background-color: #F8F7F3;
+  color: #41443F;
+  font-family: "Arial", sans-serif;
+  line-height: 1.8;
+}
+
+/* Navigation bar */
+.navbar {
+  background-color: #F7F5F0 !important;
+  border-bottom: 1px solid #E7E3DA;
+  padding: 15px 25px;
+}
+
+.navbar-brand {
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  letter-spacing: 0.5px;
+  color: #41443F !important;
+}
+
+.nav-link {
+  color: #686D62 !important;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #A0A995 !important;
+}
+
+/* Main headings */
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  color: #555D50;
+  font-weight: normal;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+/* Paragraphs */
+p {
+  color: #555750;
+  font-size: .9rem;
+}
+
+/* Links */
+a {
+  color: #78836F;
+}
+
+a:hover {
+  color: #535F4B;
+}
+
+/* Page spacing */
+#quarto-content {
+  padding-top: 35px;
+}
+
+/* Footer */
+.nav-footer {
+  border-top: 1px solid #E7E3DA;
+  background-color: #F7F5F0;
+  color: #77796F;
+}
+
+/* Adjust profile image */
+.about-image {
+  width: 15em !important;
+  max-width: 100%;
+}
+
+/* Give social links more breathing room */
+.about-links {
+  font-size: 1.2rem !important;
+  margin-top: 25px !important;
+  gap: 12px;
+}
+
+/* Improve overall profile spacing */
+.about-entity {
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+/* Show the entire photo in Broadside */
+.quarto-about-broadside .about-entity {
+  background-size: contain !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  height: 500px !important;
+  min-height: 500px !important;
+}  
+/* Snail on homepage: crawl upward */
+body.home-page #crawling-snail {
+  position: fixed;
+  left: -20px;
+  bottom: -120px;
+  z-index: 99999;
+  pointer-events: none;
+  animation: snail-up 8s linear forwards;
+}
+
+/* Snail on other pages: crawl downward */
+body:not(.home-page) #crawling-snail {
+  position: fixed;
+  right: -20px;
+  top: -120px;
+  z-index: 99999;
+  pointer-events: none;
+  animation: snail-down 8s linear forwards;
+}
+
+/* Snail image size */
+#crawling-snail img {
+  width: 150px;
+  height: auto;
+  transform: rotate(-90deg);
+}
+
+/* Upward movement */
+@keyframes snail-up {
+  from { bottom: -120px; }
+  to { bottom: 100vh; }
+}
+
+/* Downward movement */
+@keyframes snail-down {
+  from { top: -120px; }
+  to { top: 100vh; }
+}
+
+/* Make navigation bar larger */
+.navbar {
+  min-height: 85px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+/* Increase navigation text size */
+.navbar .nav-link {
+  font-size: 17px !important;
+  padding: 12px 18px !important;
+}
+
+/* Make website title larger */
+.navbar .navbar-brand {
+  font-size: 24px !important;
+  font-weight: 600;
+}
+
+/* Make dropdown menu text larger */
+.navbar .dropdown-item {
+  font-size: 16px !important;
+  padding: 10px 18px !important;
+}
+
+.navbar-brand {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 32px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  color: #41463F !important;
+}
+/* css styles */

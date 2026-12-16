@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-0f6c574da7a363ae419185a03fc457d6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4dedb7e969196daeb6ccc13ea17f86a3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,7 +77,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed home-page fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -98,10 +98,25 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./education.qmd">
+ <span class="dropdown-text">Education</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./research.html">
+ <span class="dropdown-text">Research Experience</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./poster.html">
+ <span class="dropdown-text">Research Poster</span></a>
+  </li>  
+    </ul>
+  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -115,22 +130,53 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<div class="quarto-about-jolla">
-  <img src="cropped 2.png" class="about-image
-  rounded " style="width: 15em;">
- <header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-about-broadside column-page">
+  <div class="about-main">
+    <div class="about-entity" style="background-image: url('cropped 2.png')"></div>
+    <div class="about-contents"><header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Olivia Clausen</h1>
 </div>
 <div class="quarto-title-meta">
   </div>
 </header><main class="content" id="quarto-document-content">
-<p>This is a personal website</p>
+<section id="greetings" class="level2">
+<h2 data-anchor-id="greetings">Greetings!</h2>
+<p>I am Olivia Clausen, a graduate student at Colorado State University pursuing a Professional Science Master’s in Ecosystem Science and Sustainability, with a focus in Water Resources.</p>
+<p>I am extremely passionate about aquatic ecology, environmental research, and ecosystem sustainability. I enjoy exploring scientific questions, gaining hands-on research experience, and educating others about our interactions with the natural world.</p>
+<p>My experience includes laboratory and field research, environmental education, science communication, and program leadership. I am especially interested in opportunities that allow me to continue developing my research skills and contribute to meaningful environmental work.</p>
+<div id="crawling-snail">
+<p><img src="images/snail5.png" alt="A little snail"></p>
+</div>
+<style>
+#crawling-snail {
+  position: fixed;
+  left: -20px;
+  bottom: -120px;
+  z-index: 99999;
+  pointer-events: none;
+  animation: snail-climb 8s linear forwards;
+}
+#crawling-snail img {
+  width: 150px;
+  height: auto;
+  transform: rotate(90deg);
+}
+@keyframes snail-climb {
+  from {
+    bottom: -120px;
+  }
+  to {
+    bottom: 100vh;
+  }
+}
+</style>
 
 
-</main> 
-  <hr class="about-sep">
-   <div class="about-links">
+</section>
+</main></div>
+  </div>
+  <div class="about-links">
   <a href="/linkedin.com/in/oliviaclausen102" class="about-link" rel="" target="">
     <i class="bi bi-linkedin"></i>
      <span class="about-link-text">LinkedIn</span>

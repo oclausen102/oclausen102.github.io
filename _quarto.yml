@@ -6,20 +6,26 @@ project:
 website:
   title: "Olivia Clausen"
   navbar:
+    background: "#F7F5F0"
+    foreground: "#41463F"
     left:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-        text: About
+
+      - text: About
+        menu:
+          - href: education.qmd
+            text: Education
+          - href: research.qmd
+            text: Research Experience
+          - href: poster.qmd
+            text: Research Poster
 
 format:
   html:
-    theme:
-      - sandstone
-      - brand
+    theme: flatly
     css: styles.css
-    toc: true
+    toc: false
 
 editor: visual
-
 

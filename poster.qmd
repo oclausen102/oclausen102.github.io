@@ -1,0 +1,9 @@
+---
+title: "Research Poster"
+---
+
+<div style="max-width: 1100px; margin: 0 auto;">
+
+![](images/OClausen_CSUR2023_poster.jpg){width="100%"}
+
+</div>

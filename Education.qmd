@@ -1,0 +1,72 @@
+---
+title: "Education"
+---
+
+#### **Colorado State University** {#sec-colorado-state-university}
+
+![](images/csu.jpeg){width="97"}
+
+Professional Science Master's, Ecosystem Science and Sustainability
+
+Expected Graduation: Summer 2027
+
+::: {.callout-note collapse="true" appearance="minimal" icon="false"}
+## Relevant Coursework
+
+- Managing for Ecosystem Sustainability
+
+- Ecosystem Sustainability for Professionals
+
+- Environmental Data Science Applications
+
+- Greenhouse Gas Policies
+
+- Analysis of Environmental Impact (NEPA Analysis)
+
+- Conservation Communication Fundamentals
+
+- Strategic Communications for Conservation
+:::
+
+#### **Fordham University**
+
+![](images/fordham%20.jpeg){width="101"}
+
+Bachelors of Science (B.Sc), Biological Sciences
+
+Minors: Psychology and Environmental Studies
+
+Graduated: 2025, *cum laude*
+
+::: {.callout-note collapse="true" appearance="minimal" icon="false"}
+## Relevant Coursework
+
+- Biology
+
+- Ecology
+
+- Statistics
+
+- Calculus
+
+- Genetics
+
+- General Chemistry
+
+- Organic Chemistry
+
+- Cell Biology
+
+- Microbiology
+
+- Evolutionary Biology
+
+- Animal Behavior
+
+- Physics
+
+- Media and the Environment
+
+- Ecology of Diatoms in River Foodwebs (Research Tutorial)
+:::
+

@@ -1,10 +1,10 @@
 ---
+body-classes: home-page
 title: "Olivia Clausen"
 image: cropped 2.png
 about: 
-  template: jolla
-  image-shape: rounded
-  image-width: 15em
+  template: broadside
+  image-width: 60%
   links:
     - icon: linkedin
       text: LinkedIn
@@ -17,4 +17,41 @@ about:
       href: mailto:olivia.clausen@colostate.edu
 ---
 
-This is a personal website
+## Greetings!
+
+I am Olivia Clausen, a graduate student at Colorado State University pursuing a Professional Science Master's in Ecosystem Science and Sustainability, with a focus in Water Resources.
+
+I am extremely passionate about aquatic ecology, environmental research, and ecosystem sustainability. I enjoy exploring scientific questions, gaining hands-on research experience, and educating others about our interactions with the natural world.
+
+My experience includes laboratory and field research, environmental education, science communication, and program leadership. I am especially interested in opportunities that allow me to continue developing my research skills and contribute to meaningful environmental work.
+
+      
+<div id="crawling-snail">
+  <img src="images/snail5.png" alt="A little snail">
+</div>
+
+<style>
+#crawling-snail {
+  position: fixed;
+  left: -20px;
+  bottom: -120px;
+  z-index: 99999;
+  pointer-events: none;
+  animation: snail-climb 8s linear forwards;
+}
+
+#crawling-snail img {
+  width: 150px;
+  height: auto;
+  transform: rotate(90deg);
+}
+
+@keyframes snail-climb {
+  from {
+    bottom: -120px;
+  }
+  to {
+    bottom: 100vh;
+  }
+}
+</style>
